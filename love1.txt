@@ -2,4 +2,8 @@ I love branch 1
 
 I STILL LOVE BRANCH 1
 
+<<<<<<< HEAD
 DOn't mess with it
+=======
+I am messing with your file
+>>>>>>> branch2
